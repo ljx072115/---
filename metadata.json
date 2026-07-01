@@ -1,0 +1,6 @@
+{
+  "name": "Smart Novel Writing Studio",
+  "description": "An AI-powered professional workspace for novelists featuring outline planners, world bibles, writing assistants, and multi-agent review matrices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
